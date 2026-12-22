@@ -1,0 +1,242 @@
+/*!
+MIT License
+
+Copyright (c) 2026 Nick Mu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+
+/* Your Window · Regenerate with node build-css.mjs. Use data-window on the root or on one section. */
+
+:where([data-window="original"]) {
+  color-scheme: light;
+  --yw-bg: #cfd1cc;
+  --yw-surface: #d9dbd7;
+  --yw-field: #dddfdb;
+  --yw-text: #565756;
+  --yw-reading: #313130;
+  --yw-strong: #151515;
+  --yw-accent: #4d4f6b;
+  --yw-on-accent: #cfd1cc;
+  --yw-danger: #752c32;
+  --yw-line: #acada9;
+}
+
+:where([data-window="summer"]) {
+  color-scheme: light;
+  --yw-bg: #d8e2b8;
+  --yw-surface: #e0e8c7;
+  --yw-field: #e4ebcd;
+  --yw-text: #5b5f50;
+  --yw-reading: #32342d;
+  --yw-strong: #151515;
+  --yw-accent: #42590e;
+  --yw-on-accent: #d8e2b8;
+  --yw-danger: #752c32;
+  --yw-line: #b3bb99;
+}
+
+:where([data-window="snow"]) {
+  color-scheme: light;
+  --yw-bg: #d8e3ec;
+  --yw-surface: #e0e9f0;
+  --yw-field: #e4ebf2;
+  --yw-text: #5b5f62;
+  --yw-reading: #323435;
+  --yw-strong: #151515;
+  --yw-accent: #355e82;
+  --yw-on-accent: #d8e3ec;
+  --yw-danger: #752c32;
+  --yw-line: #b3bcc3;
+}
+
+:where([data-window="clear"]) {
+  color-scheme: light;
+  --yw-bg: #d5cabb;
+  --yw-surface: #ded5c9;
+  --yw-field: #e2dacf;
+  --yw-text: #57544f;
+  --yw-reading: #32302e;
+  --yw-strong: #151515;
+  --yw-accent: #82401f;
+  --yw-on-accent: #d5cabb;
+  --yw-danger: #752c32;
+  --yw-line: #b1a89b;
+}
+
+:where([data-window="evergreen"]) {
+  color-scheme: light;
+  --yw-bg: #a6b9bd;
+  --yw-surface: #b9c8cb;
+  --yw-field: #c1ced1;
+  --yw-text: #414647;
+  --yw-reading: #282b2b;
+  --yw-strong: #151515;
+  --yw-accent: #164c4c;
+  --yw-on-accent: #a6b9bd;
+  --yw-danger: #752c32;
+  --yw-line: #8a9a9d;
+}
+
+:where([data-window="original"][data-window-mode="dark"]) {
+  color-scheme: dark;
+  --yw-bg: #181a1e;
+  --yw-surface: #2c2d31;
+  --yw-field: #343539;
+  --yw-text: #a7a8aa;
+  --yw-reading: #d6d7d7;
+  --yw-strong: #f8f8f8;
+  --yw-accent: #d5ccf5;
+  --yw-on-accent: #181a1e;
+  --yw-danger: #fcb8ae;
+  --yw-line: #494b4e;
+}
+
+:where([data-window="summer"][data-window-mode="dark"]) {
+  color-scheme: dark;
+  --yw-bg: #19383a;
+  --yw-surface: #2d494b;
+  --yw-field: #355052;
+  --yw-text: #b7c0c0;
+  --yw-reading: #e5e8e8;
+  --yw-strong: #f8f8f8;
+  --yw-accent: #e6ed98;
+  --yw-on-accent: #19383a;
+  --yw-danger: #fcb8ae;
+  --yw-line: #4a6264;
+}
+
+:where([data-window="snow"][data-window-mode="dark"]) {
+  color-scheme: dark;
+  --yw-bg: #293649;
+  --yw-surface: #3b4758;
+  --yw-field: #434e5f;
+  --yw-text: #bdc1c6;
+  --yw-reading: #eaeaec;
+  --yw-strong: #f8f8f8;
+  --yw-accent: #a8d4f5;
+  --yw-on-accent: #293649;
+  --yw-danger: #fcb8ae;
+  --yw-line: #576170;
+}
+
+:where([data-window="clear"][data-window-mode="dark"]) {
+  color-scheme: dark;
+  --yw-bg: #231f22;
+  --yw-surface: #363235;
+  --yw-field: #3d3a3d;
+  --yw-text: #abaaab;
+  --yw-reading: #d8d7d8;
+  --yw-strong: #f8f8f8;
+  --yw-accent: #ffc594;
+  --yw-on-accent: #231f22;
+  --yw-danger: #fcb8ae;
+  --yw-line: #524f51;
+}
+
+:where([data-window="evergreen"][data-window-mode="dark"]) {
+  color-scheme: dark;
+  --yw-bg: #15272a;
+  --yw-surface: #29393c;
+  --yw-field: #314144;
+  --yw-text: #a6adae;
+  --yw-reading: #d6d9d9;
+  --yw-strong: #f8f8f8;
+  --yw-accent: #9fe3d4;
+  --yw-on-accent: #15272a;
+  --yw-danger: #fcb8ae;
+  --yw-line: #475557;
+}
+
+@media (prefers-color-scheme: dark) {
+  :where([data-window="original"][data-window-mode="system"]) {
+    color-scheme: dark;
+    --yw-bg: #181a1e;
+    --yw-surface: #2c2d31;
+    --yw-field: #343539;
+    --yw-text: #a7a8aa;
+    --yw-reading: #d6d7d7;
+    --yw-strong: #f8f8f8;
+    --yw-accent: #d5ccf5;
+    --yw-on-accent: #181a1e;
+    --yw-danger: #fcb8ae;
+    --yw-line: #494b4e;
+  }
+
+  :where([data-window="summer"][data-window-mode="system"]) {
+    color-scheme: dark;
+    --yw-bg: #19383a;
+    --yw-surface: #2d494b;
+    --yw-field: #355052;
+    --yw-text: #b7c0c0;
+    --yw-reading: #e5e8e8;
+    --yw-strong: #f8f8f8;
+    --yw-accent: #e6ed98;
+    --yw-on-accent: #19383a;
+    --yw-danger: #fcb8ae;
+    --yw-line: #4a6264;
+  }
+
+  :where([data-window="snow"][data-window-mode="system"]) {
+    color-scheme: dark;
+    --yw-bg: #293649;
+    --yw-surface: #3b4758;
+    --yw-field: #434e5f;
+    --yw-text: #bdc1c6;
+    --yw-reading: #eaeaec;
+    --yw-strong: #f8f8f8;
+    --yw-accent: #a8d4f5;
+    --yw-on-accent: #293649;
+    --yw-danger: #fcb8ae;
+    --yw-line: #576170;
+  }
+
+  :where([data-window="clear"][data-window-mode="system"]) {
+    color-scheme: dark;
+    --yw-bg: #231f22;
+    --yw-surface: #363235;
+    --yw-field: #3d3a3d;
+    --yw-text: #abaaab;
+    --yw-reading: #d8d7d8;
+    --yw-strong: #f8f8f8;
+    --yw-accent: #ffc594;
+    --yw-on-accent: #231f22;
+    --yw-danger: #fcb8ae;
+    --yw-line: #524f51;
+  }
+
+  :where([data-window="evergreen"][data-window-mode="system"]) {
+    color-scheme: dark;
+    --yw-bg: #15272a;
+    --yw-surface: #29393c;
+    --yw-field: #314144;
+    --yw-text: #a6adae;
+    --yw-reading: #d6d9d9;
+    --yw-strong: #f8f8f8;
+    --yw-accent: #9fe3d4;
+    --yw-on-accent: #15272a;
+    --yw-danger: #fcb8ae;
+    --yw-line: #475557;
+  }
+}
+
+:where([data-window="original"], [data-window="summer"], [data-window="snow"], [data-window="clear"], [data-window="evergreen"]) {
+  background-color: var(--yw-bg);
+  color: var(--yw-text);
+}

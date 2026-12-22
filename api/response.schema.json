@@ -1,0 +1,384 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Your Window · resolveWindow result",
+  "type": "object",
+  "properties": {
+    "theme": {
+      "enum": [
+        "original",
+        "summer",
+        "snow",
+        "clear",
+        "evergreen",
+        null
+      ]
+    },
+    "scheme": {
+      "enum": [
+        "light",
+        "dark",
+        null
+      ]
+    },
+    "tokens": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "--yw-bg": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-surface": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-field": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-text": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-reading": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-strong": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-accent": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-on-accent": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-danger": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "--yw-line": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            }
+          },
+          "required": [
+            "--yw-bg",
+            "--yw-surface",
+            "--yw-field",
+            "--yw-text",
+            "--yw-reading",
+            "--yw-strong",
+            "--yw-accent",
+            "--yw-on-accent",
+            "--yw-danger",
+            "--yw-line"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "place": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "latitude": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "longitude": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "timeZone": {
+              "type": "string",
+              "minLength": 1,
+              "description": "IANA time zone, e.g. America/Los_Angeles."
+            }
+          },
+          "required": [
+            "label",
+            "latitude",
+            "longitude",
+            "timeZone"
+          ],
+          "additionalProperties": false
+        },
+        "clock": {
+          "type": "object",
+          "properties": {
+            "date": {
+              "type": "string",
+              "format": "date"
+            },
+            "localTime": {
+              "type": "string",
+              "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+            }
+          },
+          "required": [
+            "date",
+            "localTime"
+          ],
+          "additionalProperties": false
+        },
+        "daylight": {
+          "type": "object",
+          "properties": {
+            "date": {
+              "type": "string",
+              "format": "date"
+            },
+            "localTime": {
+              "type": "string",
+              "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+            },
+            "sunrise": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+                }
+              ]
+            },
+            "solarNoon": {
+              "type": "string",
+              "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+            },
+            "sunset": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+                }
+              ]
+            },
+            "daylightMinutes": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1440
+            },
+            "isDay": {
+              "type": "boolean"
+            },
+            "polar": {
+              "enum": [
+                "night",
+                "day",
+                null
+              ]
+            }
+          },
+          "required": [
+            "date",
+            "localTime",
+            "sunrise",
+            "solarNoon",
+            "sunset",
+            "daylightMinutes",
+            "isDay",
+            "polar"
+          ],
+          "additionalProperties": false
+        },
+        "weatherCode": {
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            45,
+            48,
+            51,
+            53,
+            55,
+            56,
+            57,
+            61,
+            63,
+            65,
+            66,
+            67,
+            71,
+            73,
+            75,
+            77,
+            80,
+            81,
+            82,
+            85,
+            86,
+            95,
+            96,
+            97,
+            99
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "decisions": {
+      "type": "object",
+      "properties": {
+        "place": {
+          "enum": [
+            "off",
+            "unused",
+            "manual",
+            "provider",
+            "unavailable"
+          ]
+        },
+        "time": {
+          "enum": [
+            "off",
+            "unused",
+            "unavailable",
+            "clock",
+            "manual_clock",
+            "clock_solar",
+            "manual_solar"
+          ]
+        },
+        "weather": {
+          "enum": [
+            "off",
+            "manual",
+            "provider",
+            "unavailable",
+            "unused",
+            "overridden"
+          ]
+        },
+        "style": {
+          "enum": [
+            "off",
+            "weather",
+            "manual",
+            "fallback"
+          ]
+        }
+      },
+      "required": [
+        "place",
+        "time",
+        "weather",
+        "style"
+      ],
+      "additionalProperties": false
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "place_unavailable",
+          "time_unavailable",
+          "weather_unavailable",
+          "weather_needs_place",
+          "accent_adjusted"
+        ]
+      }
+    },
+    "light": {
+      "description": "Simulated window light. Strength and softness are design parameters, not measured irradiance.",
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-f]{6}$"
+            },
+            "strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "softness": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "color",
+            "strength",
+            "softness"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "required": [
+    "theme",
+    "scheme",
+    "tokens",
+    "context",
+    "decisions",
+    "warnings",
+    "light"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "theme": {
+        "type": "null"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "scheme": {
+        "type": "null"
+      },
+      "tokens": {
+        "maxProperties": 0
+      },
+      "light": {
+        "type": "null"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "scheme": {
+        "type": "string"
+      },
+      "tokens": {
+        "minProperties": 10
+      },
+      "light": {
+        "type": "object"
+      }
+    }
+  }
+}

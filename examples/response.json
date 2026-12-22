@@ -1,0 +1,47 @@
+{
+  "theme": "evergreen",
+  "scheme": "dark",
+  "tokens": {
+    "--yw-bg": "#2f4045",
+    "--yw-surface": "#415055",
+    "--yw-field": "#48575b",
+    "--yw-text": "#c8cccd",
+    "--yw-reading": "#f6f7f7",
+    "--yw-strong": "#f9f9f9",
+    "--yw-accent": "#9fe3d4",
+    "--yw-on-accent": "#2f4045",
+    "--yw-danger": "#fcbbb1",
+    "--yw-line": "#5b696d"
+  },
+  "light": {
+    "color": "#7e969a",
+    "strength": 0.53,
+    "softness": 0.92
+  },
+  "context": {
+    "place": {
+      "label": "Seattle, WA",
+      "timeZone": "America/Los_Angeles",
+      "latitude": 47.61,
+      "longitude": -122.33
+    },
+    "weatherCode": 61,
+    "daylight": {
+      "date": "2026-12-18",
+      "localTime": "17:00",
+      "sunrise": "07:53",
+      "solarNoon": "12:06",
+      "sunset": "16:19",
+      "daylightMinutes": 506,
+      "isDay": false,
+      "polar": null
+    }
+  },
+  "decisions": {
+    "place": "manual",
+    "time": "manual_solar",
+    "weather": "manual",
+    "style": "weather"
+  },
+  "warnings": []
+}

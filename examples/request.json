@@ -1,0 +1,21 @@
+{
+  "place": {
+    "mode": "manual",
+    "label": "Seattle, WA",
+    "latitude": 47.61,
+    "longitude": -122.33,
+    "timeZone": "America/Los_Angeles"
+  },
+  "time": {
+    "mode": "manual",
+    "at": "2026-12-18T17:00:00-08:00"
+  },
+  "weather": {
+    "mode": "manual",
+    "code": 61
+  },
+  "style": {
+    "mode": "auto",
+    "fallback": "snow"
+  }
+}
